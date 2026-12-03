@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+TOMA LOS VALORES DE ENTRADA 4 BITS Y LOS CONVIERTE A UN DISPLAY DE 7 SEGMENTOS.
 
 ## How to test
 
-Explain how to use your project
+SE CONECTA UN INTERRUPTOR DE 4 POSICIONES EN EL PUERTO UI_IN  DE 3:0 Y UN DISPLAY DE 7 SEGMENTOS EN OU_OUT DE 6:0 
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+DIP SWITCH, DISPLAY 7 SEGMENTOS. 
